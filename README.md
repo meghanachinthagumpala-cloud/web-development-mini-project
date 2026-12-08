@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -168,27 +169,6 @@ footer {
     }
 }
 
-/* Fix colours when saving as PDF */
-* {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-}
-
-@media print {
-    body {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-    }
-
-    header, .hero, .about, .skills,
-    .education, .edu-box, .projects,
-    .contact, footer {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-    }
-}
-
-
 </style>
 </head>
 
@@ -281,8 +261,8 @@ footer {
 <!-- Contact -->
 <section id="contact" class="contact">
     <h2>Contact Me</h2>
-    <p>Email: yourmail@gmail.com</p>
-    <p>Phone: Your Phone Number</p>
+    <p>Email: meghanachinthagumpalal@gmail.com</p>
+    <p>Phone:8688397768 </p>
     <p>Location: Vijayawada, Andhra Pradesh, India</p>
 </section>
 
@@ -293,3 +273,4 @@ footer {
 
 </body>
 </html>
+
